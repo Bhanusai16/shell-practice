@@ -1,6 +1,6 @@
 #!/bin/bash
-person1=srinu
-person2=pradeep
+person1=$1
+person2=$2
 
 echo "$person1:: ehat are you doing $person2"
 echo "$person2:: im learning devops with aws $person1"
